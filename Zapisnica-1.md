@@ -1,2 +1,9 @@
 # Stretnutie so zadavatelom
 Prve stretnutie so zadavatelom sa uskutocni v utorok 5.10.2021 o 13:05 v pavilone fyziky.
+Slová zadávateľa:
+To, o čo sa nám jedná môžeme zhrnúť tak, že jedná sa o spracovanie interferečných obrázkov. Momentálne existuje niekoľko softvérov, ktoré ale nemajú  detektor, ktorý by určil intenzitu, pretože by to bolo drahšie. A teda po odfotení nejakou lacnou kamerou sa obrazec zobrazí na "papieri"/"tienitku" zosníma sa, tak by softvér mal urobiť:
+Krúžky sú len na nejakej časti tej snímky, ale inde niesú, teda obrazec vznikne tak, že máme vzorku(kúskymonokryštálov kremíka), na to nanesieme vrstvu, a tá vrstva urobí to, že v nej sú nejaké napätia, a ona je schopná ten kremík ohnúť. Ohne to tak, že polomer krivosti býva pár metrov. Teda to nie je niečo, čo človek uvidí voľným okom. Meria sa to opticky. Teda vzorka sa použije ako jedno zrkadlo a druhé zrkadlo úplne rovinné sa dá niekam do nejakej vzdialenosti, a keď požijeme laser, tak vieme na tienitku zložiť tie dve vlnenia. A na obrázku je to znázornené tým, že do toho prvého krúžku(minima) sa vošla 1/2 vlnovej dĺžky svetla, na druhom sú 2/2... Spolu nám to vytvára vrstevnice (nie nutne kruhy, no vždy je to ohnutné konvexne/konkávne). Teda potrebujeme dešifráciu, že by sme to vedeli preniesť do tvaru vzorky, na základe toho, čo vieme o tom obrázku. My vzdialenosti od stredu vieme určiť na nanometre presne, teda vzdialenosť laseru je od stredu po jeden bod jeden-krát vlnovej dĺžky, po ďalší bod dva-krát vlnovej dĺžky, tri-krát atď. Z čoho nám vznikne akokeby vrstevnica - interferenčné maximá, ktoré zodpovedajú tomu, ako je to ohnuté. Ak to ohnem viac, tak tie vrstevnice/krúžky sa nakopia.
+
+Teda vo softvéri by sa mohlo dať povedať, že tlačidlom označím veľkosť 1cm, viem ako sú ďaleko maximá a minimá, viem zistiť polomer, to čo potrebujeme. Môžu tam byť ale odchýlky, môže sa stať že to nebude presne guľový vrchlík. 
+
+
