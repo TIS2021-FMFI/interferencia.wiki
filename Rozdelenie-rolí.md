@@ -4,7 +4,7 @@ Role sme si rozdelili nasledovne:
 Dokumentácia: Pavel Semenov
 ***
 
-Manažment dokumentácie: Pavel Semenov
+Komunikácia: Pavel Semenov
 ***
 
 Implementácia: Katarína Dzurendová
