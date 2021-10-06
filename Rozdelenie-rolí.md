@@ -1,5 +1,5 @@
-Role sme si rozdelili nasledovne:
-Dokumentácia: Pavel Semenov> 
+Role sme si rozdelili nasledovne:# 
+Dokumentácia: Pavel Semenov
 Manažment dokumentácie: Pavel Semenov
 ***
 
