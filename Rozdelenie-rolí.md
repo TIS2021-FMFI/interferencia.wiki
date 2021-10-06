@@ -1,13 +1,10 @@
-Role sme si rozdelili nasledovne:
-***
+### Role sme si rozdelili nasledovne:
 
-Dokumentácia: Pavel Semenov
-***
 
-Komunikácia: Pavel Semenov
-***
+* Dokumentácia: Pavel Semenov
 
-Implementácia: Katarína Dzurendová
-***
+* Komunikácia: Pavel Semenov
 
-Manažment práce: Michaela Mattová
+* Implementácia: Katarína Dzurendová
+
+* Manažment práce: Michaela Mattová
