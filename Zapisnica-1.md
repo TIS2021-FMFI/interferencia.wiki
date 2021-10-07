@@ -9,7 +9,7 @@ Teda vo softvéri by sa mohlo dať povedať, že budú tam dve tlačidlá, kde j
 V najlepšom prípade by program automaticky spracoval obrázok a označil, kde je maximálne a minimálne r (ktorým smerom). Snímok sa spracuje do nejakého adresára, a teda uloží aj s tým zisteným r.
 
 Program by mal vedieť:
-1. spracovanie vstupného obrázku JPEG., PNG.
+1. načítanie vstupného obrázku JPEG., PNG.
 2. vyhladiť obrázok, vedieť určiť vzdialenosť maxím v definovaných smeroch. Ak vieme vzdialenosť, a  vieme že je to guľový vrchlík, tak sa dá nájsť také r, kde by tie odchýlky boli minimálne (porovnať všetky minimá, spriemerovať/ ku ktorému sa približuje najviac)
 
 
