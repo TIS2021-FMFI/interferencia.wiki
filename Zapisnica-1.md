@@ -11,7 +11,7 @@ V najlepšom prípade by program automaticky spracoval obrázok a označil, kde 
 Program by mal vedieť:
 1. načítanie vstupného obrázku JPEG., PNG.
 2. zobraziť obrázok, vygenerovať graf interferencie podľa toho čo zvolí používateľ 
-3. vedieť určiť vzdialenosť maxím v definovaných smeroch. Ak vieme vzdialenosť, a  vieme že je to guľový vrchlík, tak sa dá nájsť také r, kde by tie odchýlky boli minimálne (porovnať všetky minimá, spriemerovať/ ku ktorému sa približuje najviac)
+3. vedieť určiť vzdialenosť minimálne a maximálne r
 
 
 
