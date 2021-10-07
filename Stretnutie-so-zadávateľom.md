@@ -11,7 +11,7 @@ V najlepšom prípade by program automaticky spracoval obrázok a označil, kde 
 Program by mal vedieť:
 1. načítanie vstupného obrázku JPEG., PNG.
 2. zobraziť obrázok, vygenerovať graf interferencie podľa toho čo zvolí používateľ 
-3. vedieť určiť vzdialenosť minimálne a maximálne r
+3. vedieť určiť minimálne a maximálne r
 
 
 
