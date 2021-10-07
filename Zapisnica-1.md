@@ -6,7 +6,7 @@ Obrazec vznikne tak, že po odfotení nejakou lacnou kamerou sa obrazec zobrazí
 
 Teda vo softvéri by sa mohlo dať povedať, že budú tam dve tlačidlá, kde jedno bude slúžiť na to, aby si používateľ vedel označiť  1cm na obrázku, a druhé bude slúžiť na vymedzenie úsečky ľubovoľnej dĺžky, aby používateľ mohol označiť interval, ktorý bude spracovaný programom, tak aby bol graf čo najhladší. Z grafu uvidíme maximá a minimá, a teda na základe toho neskôr program vie určiť polomer, ktorý je nutným výsledkom pre používateľa.  
 
-V najlepšom prípade by program automaticky spracoval obrázok a označil, kde je maximálne a minimálne r (ktorým smerom). Alebo teda r sa mení v intervale (r_min, r_max). Snímok sa spracuje do nejakého adresára, a teda uloží aj s tým zisteným r.
+V najlepšom prípade by program automaticky spracoval obrázok a označil, kde je maximálne a minimálne r (ktorým smerom). Snímok sa spracuje do nejakého adresára, a teda uloží aj s tým zisteným r.
 
 Program by mal vedieť:
 1. spracovanie obrázku JPEG., GIF. do dát. formátu
