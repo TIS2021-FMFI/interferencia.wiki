@@ -25,3 +25,4 @@
 	* Michaela: paragraphs 1.1-1.3
 	* Katarina: paragraphs 1.4-2.1
 	* Pavel: paragraphs 2.2-2.5
+* (optional) Try out OpenCV calibration
