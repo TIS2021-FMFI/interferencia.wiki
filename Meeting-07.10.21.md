@@ -1,7 +1,7 @@
 # Team meeting
-### Date: 07.10.2021
+**Date: 07.10.2021**
 
-### Attenders:
+**Attenders:**
 * Pavel Semenov
 * Michaela Mattova
 * Katarina Dzurendova
