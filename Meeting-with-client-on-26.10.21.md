@@ -1,5 +1,5 @@
 # Meeting with client
-**Date: 27.10.2021**
+**Date: 26.10.2021**
 
 **Attenders:**
 * Branislav Grancic (further referenced as `client`)
