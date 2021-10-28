@@ -28,4 +28,5 @@
 * Katarina, Pavel: prepare small app for camera calibration test purposes
 * Pavel: print out calibration image
 * Pavel: create new issues for corresponding tasks
-* Michaela: prepare the "design of information system" document
+* Michaela: prepare the "design of information system" document structure and fill out some easy parts
+* everyone: start working on "design of information system" document (low importance for now)
