@@ -1,4 +1,4 @@
-# Meeting with client
+# Meeting with the client
 **Date: 26.10.2021**
 
 **Attenders:**
